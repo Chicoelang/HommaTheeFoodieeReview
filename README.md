@@ -1,3 +1,10 @@
+Kalo mau jalanin project nyaa:
+1. Git Clone
+2. Buka terminal dan ketik "npm install"
+3. Jikaa sudaah buat file bernama (.env)
+4. Isi file nyaa(.env)nya
+5. Cara runnya ketik di terminal "npm run dev"
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
